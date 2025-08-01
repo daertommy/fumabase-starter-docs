@@ -1,0 +1,47 @@
+{
+  "logo": {
+    "dark": "/logo/light.svg",
+    "light": "/logo/dark.svg"
+  },
+  "name": "fumabase-starter",
+  "footer": {
+    "links": [
+      {
+        "items": [
+          {
+            "href": "https://fumabase.com",
+            "label": "Fumabase"
+          }
+        ],
+        "header": "Documentation"
+      }
+    ],
+    "socials": {
+      "github": "https://github.com/remorses",
+      "twitter": "https://x.com/__morse"
+    }
+  },
+  "navbar": {
+    "links": [
+      {
+        "href": "https://fumabase.com",
+        "icon": "document",
+        "label": "Home"
+      }
+    ],
+    "primary": {
+      "href": "https://fumabase.com/login",
+      "type": "button",
+      "label": "Get Started"
+    }
+  },
+  "siteId": "cmdsy3fhm0000hqq3u59f4ety",
+  "$schema": "https://fumabase.com/fumabase.json",
+  "domains": [
+    "emanuele-filiberto-di-savoia-2dl2xa29.fumabase.com"
+  ],
+  "favicon": {
+    "dark": "/favicon.svg",
+    "light": "/favicon.svg"
+  }
+}
